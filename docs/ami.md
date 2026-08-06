@@ -3,10 +3,10 @@
 > [!IMPORTANT]
 > Key information users need to know to achieve their goal.
 
-3.3v
-[GND] [RX] [TX] [ ]
-38400 bod
-sysadmin / superuser
+3.3v  
+[GND] [RX] [TX] [ ]  
+38400 bod  
+sysadmin / superuser  
 ```sh
 PC0M42FJ login: sysadmin
 Password:
