@@ -4,7 +4,7 @@
 > Key information users need to know to achieve their goal.
 
 3.3v  
-[GND] [RX] [TX] [ ]  
+[GND] [RX] [TX] [   ]  
 38400 bod  
 sysadmin / superuser  
 ```sh
